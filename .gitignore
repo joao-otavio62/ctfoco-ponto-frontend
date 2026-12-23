@@ -48,3 +48,7 @@ coverage/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# ---------- AMBIENTE E CACHE DE BUILD ----------
+.env.production
+*.tsbuildinfo
